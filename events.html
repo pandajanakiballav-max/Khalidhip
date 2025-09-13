@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - Khalidhip Village</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>Khalidhip Village</h1>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="attractions.html" class="nav-link">Attractions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="events.html" class="nav-link active">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Village Events</h1>
+                <p>Join us for celebrations, festivals, and community gatherings throughout the year</p>
+            </div>
+        </section>
+
+        <!-- Event Categories -->
+        <section class="event-categories">
+            <div class="container">
+                <div class="category-buttons">
+                    <button class="category-btn active" data-category="all">All Events</button>
+                    <button class="category-btn" data-category="seasonal">Seasonal</button>
+                    <button class="category-btn" data-category="cultural">Cultural</button>
+                    <button class="category-btn" data-category="recreational">Recreational</button>
+                    <button class="category-btn" data-category="community">Community</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upcoming Events -->
+        <section class="upcoming-events">
+            <div class="container">
+                <h2>Upcoming Events</h2>
+                <div class="events-timeline">
+                    <div class="event-item" data-category="seasonal">
+                        <div class="event-date">
+                            <!-- <span class="month">Oct</span>
+                            <span class="day">15</span> -->
+                           <img src="rathayatra.jpg" alt="">
+                        </div>
+                        <div class="event-content">
+                            <h3>Rath Yatra 🛕</h3>
+                            <p class="event-time">🕒 01:00 PM - 6:00 AM</p>
+                            <p class="event-location">📍khalidhip</p>
+                            <p>We Celebrate the Cart festival with great entusism and happiness in our village . </p>
+                            <button class="event-btn">Learn More</button>
+                        </div>
+                    </div>
+
+                    <div class="event-item" data-category="cultural">
+                        <div class="event-date">
+                            <img src="namebhatrika.jpg">
+                        </div>
+                        <div class="event-content">
+                            <h3>Bhattarika Jatra (Dussera)</h3>
+                            <p class="event-time">🕒 4 Days</p>
+                            <p class="event-location">📍 Sasang , Bhattrika</p>
+                            <p>Join us for an evening of local legends and ghost stories around a campfire. Bring blankets and hot cocoa will be provided.</p>
+                            <button class="event-btn">Learn More</button>
+                        </div>
+                    </div>
+
+                    <div class="event-item" data-category="recreational">
+                        <div class="event-date">
+                            <span class="month">Nov</span>
+                            <span class="day">12</span>
+                        </div>
+                        <div class="event-content">
+                            <h3>Dolo Purnima</h3>
+                            <p class="event-time">🕒 8:00 AM - 11:00 AM</p>
+                            <p class="event-location">📍 Starting at Village Hall</p>
+                            <p>Run or walk through our scenic countryside. Registration includes a t-shirt and post-race breakfast. All proceeds benefit local charities.</p>
+                            <button class="event-btn">Learn More</button>
+                        </div>
+                    </div>
+
+                    <div class="event-item" data-category="seasonal">
+                        <div class="event-date">
+                            <span class="month">Dec</span>
+                            <span class="day">01</span>
+                        </div>
+                        <div class="event-content">
+                            <h3>Holiday Tree Lighting</h3>
+                            <p class="event-time">🕒 5:00 PM - 8:00 PM</p>
+                            <p class="event-location">📍 Village Green Park</p>
+                            <p>Official start of our holiday season with tree lighting, caroling, hot chocolate, and visits from Santa. Don't miss this magical evening!</p>
+                            <button class="event-btn">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Annual Events -->
+        <section class="annual-events">
+            <div class="container">
+                <h2>Annual Traditions</h2>
+                <div class="annual-grid">
+                    <div class="annual-card" data-category="seasonal">
+                        <div class="annual-image">🌸</div>
+                        <h3>Spring Flower Festival</h3>
+                        <p class="annual-season">Every April</p>
+                        <p>Celebrate the arrival of spring with our famous tulip displays, garden tours, and plant sale. Local artists showcase spring-themed artwork.</p>
+                    </div>
+
+                    <div class="annual-card" data-category="cultural">
+                        <div class="annual-image">🎭</div>
+                        <h3>Summer Theater Series</h3>
+                        <p class="annual-season">June - August</p>
+                        <p>Outdoor performances in our natural amphitheater featuring local theater groups, musical acts, and traveling performers.</p>
+                    </div>
+
+                    <div class="annual-card" data-category="community">
+                        <div class="annual-image">🎆</div>
+                        <h3>Independence Day Celebration</h3>
+                        <p class="annual-season">July 4th</p>
+                        <p>Patriotic parade, community barbecue, live music, and spectacular fireworks display over Willowbrook Creek.</p>
+                    </div>
+
+                    <div class="annual-card" data-category="recreational">
+                        <div class="annual-image">🍎</div>
+                        <h3>Apple Butter Making</h3>
+                        <p class="annual-season">September</p>
+                        <p>Learn traditional apple butter making techniques using our restored copper kettles. Sample and purchase homemade preserves.</p>
+                    </div>
+
+                    <div class="annual-card" data-category="cultural">
+                        <div class="annual-image">🎨</div>
+                        <h3>Artisan Fair</h3>
+                        <p class="annual-season">October</p>
+                        <p>Local and regional artists display and sell handcrafted items including pottery, woodwork, textiles, and jewelry.</p>
+                    </div>
+
+                    <div class="annual-card" data-category="seasonal">
+                        <div class="annual-image">❄️</div>
+                        <h3>Winter Wonderland</h3>
+                        <p class="annual-season">December</p>
+                        <p>Month-long celebration featuring holiday markets, ice skating, sleigh rides, and our famous gingerbread house competition.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Weekly Events -->
+        <section class="weekly-events">
+            <div class="container">
+                <h2>Weekly Happenings</h2>
+                <div class="weekly-schedule">
+                    <div class="day-schedule">
+                        <h3>Monday</h3>
+                        <div class="schedule-item">
+                            <span class="time">7:00 PM</span>
+                            <span class="event">Village Council Meeting (1st Monday)</span>
+                            <span class="location">Village Hall</span>
+                        </div>
+                    </div>
+
+                    <div class="day-schedule">
+                        <h3>Tuesday</h3>
+                        <div class="schedule-item">
+                            <span class="time">6:30 PM</span>
+                            <span class="event">Book Club</span>
+                            <span class="location">Heritage Museum</span>
+                        </div>
+                    </div>
+
+                    <div class="day-schedule">
+                        <h3>Wednesday</h3>
+                        <div class="schedule-item">
+                            <span class="time">10:00 AM</span>
+                            <span class="event">Senior Center Activities</span>
+                            <span class="location">Community Center</span>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="time">7:00 PM</span>
+                            <span class="event">Yoga in the Park</span>
+                            <span class="location">Village Green</span>
+                        </div>
+                    </div>
+
+                    <div class="day-schedule">
+                        <h3>Thursday</h3>
+                        <div class="schedule-item">
+                            <span class="time">6:00 PM</span>
+                            <span class="event">Community Garden Workshop</span>
+                            <span class="location">Community Garden</span>
+                        </div>
+                    </div>
+
+                    <div class="day-schedule">
+                        <h3>Friday</h3>
+                        <div class="schedule-item">
+                            <span class="time">7:30 PM</span>
+                            <span class="event">Movie Night (Summer)</span>
+                            <span class="location">Village Green</span>
+                        </div>
+                    </div>
+
+                    <div class="day-schedule">
+                        <h3>Saturday</h3>
+                        <div class="schedule-item">
+                            <span class="time">8:00 AM</span>
+                            <span class="event">Farmers Market</span>
+                            <span class="location">Market Square</span>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="time">10:00 AM</span>
+                            <span class="event">Guided Village Tour</span>
+                            <span class="location">Village Hall</span>
+                        </div>
+                    </div>
+
+                    <div class="day-schedule">
+                        <h3>Sunday</h3>
+                        <div class="schedule-item">
+                            <span class="time">2:00 PM</span>
+                            <span class="event">Concert in the Park (Summer)</span>
+                            <span class="location">Village Green</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Submission -->
+        <section class="event-submission">
+            <div class="container">
+                <h2>Host Your Event</h2>
+                <p>Interested in organizing an event in Willowbrook? We welcome community-driven initiatives that bring people together and celebrate our village spirit.</p>
+                <div class="submission-info">
+                    <div class="submission-step">
+                        <div class="step-number">1</div>
+                        <h3>Submit Proposal</h3>
+                        <p>Contact the Village Clerk with your event proposal at least 30 days in advance.</p>
+                    </div>
+                    <div class="submission-step">
+                        <div class="step-number">2</div>
+                        <h3>Review Process</h3>
+                        <p>We'll review your proposal and help you navigate any necessary permits or requirements.</p>
+                    </div>
+                    <div class="submission-step">
+                        <div class="step-number">3</div>
+                        <h3>Promote Your Event</h3>
+                        <p>Once approved, we'll help promote your event through our website and community bulletin boards.</p>
+                    </div>
+                </div>
+                <a href="contact.html" class="cta-button">Get Started</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Willowbrook Village</h3>
+                    <p>A place where memories are made and traditions live on.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="attractions.html">Attractions</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>📍 123 Village Green, Willowbrook</p>
+                    <p>📞 (555) 123-4567</p>
+                    <p>✉️ info@willowbrook.village</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Willowbrook Village. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

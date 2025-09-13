@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attractions - Willowbrook Village</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>Willowbrook Village</h1>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="attractions.html" class="nav-link active">Attractions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="events.html" class="nav-link">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Village Attractions</h1>
+                <p>Explore the beautiful sights and landmarks that make Willowbrook special</p>
+            </div>
+        </section>
+
+        <!-- Attractions Filter -->
+        <section class="filter-section">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Attractions</button>
+                    <button class="filter-btn" data-filter="historic">Historic Sites</button>
+                    <button class="filter-btn" data-filter="nature">Nature</button>
+                    <button class="filter-btn" data-filter="recreation">Recreation</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Attractions Grid -->
+        <section class="attractions-grid">
+            <div class="container">
+                <div class="attractions-container">
+                    <!-- Historic Village Hall -->
+                    <div class="attraction-card" data-category="historic">
+                        <div class="attraction-image">🏛️</div>
+                        <div class="attraction-content">
+                            <h3>Historic Village Hall</h3>
+                            <p class="attraction-category">Historic Site</p>
+                            <p>Built in 1845, this beautiful stone building serves as the heart of our village government and hosts community meetings and events.</p>
+                            <div class="attraction-details">
+                                <span class="detail-item">📍 Village Green</span>
+                                <span class="detail-item">🕒 Mon-Fri 9AM-5PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Willowbrook Nature Trail -->
+                    <div class="attraction-card" data-category="nature">
+                        <div class="attraction-image">🌲</div>
+                        <div class="attraction-content">
+                            <h3>Willowbrook Nature Trail</h3>
+                            <p class="attraction-category">Nature</p>
+                            <p>A scenic 3-mile walking trail that winds through our old-growth forest and along the babbling brook that gives our village its name.</p>
+                            <div class="attraction-details">
+                                <span class="detail-item">📍 Trail entrance behind Village Hall</span>
+                                <span class="detail-item">🕒 Dawn to Dusk</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- The Old Mill -->
+                    <div class="attraction-card" data-category="historic">
+                        <div class="attraction-image">⚙️</div>
+                        <div class="attraction-content">
+                            <h3>The Old Mill</h3>
+                            <p class="attraction-category">Historic Site</p>
+                            <p>A restored 19th-century grist mill that operated for over 150 years. Now serves as a museum showcasing traditional milling techniques.</p>
+                            <div class="attraction-details">
+                                <span class="detail-item">📍 Mill Lane</span>
+                                <span class="detail-item">🕒 Weekends 10AM-4PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Village Green Park -->
+                    <div class="attraction-card" data-category="recreation">
+                        <div class="attraction-image">🌳</div>
+                        <div class="attraction-content">
+                            <h3>Village Green Park</h3>
+                            <p class="attraction-category">Recreation</p>
+                            <p>Our central gathering place featuring manicured lawns, mature oak trees, and a charming gazebo perfect for picnics and events.</p>
+                            <div class="attraction-details">
+                                <span class="detail-item">📍 Center of Village</span>
+                                <span class="detail-item">🕒 Always Open</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Heritage Museum -->
+                    <div class="attraction-card" data-category="historic">
+                        <div class="attraction-image">🏛️</div>
+                        <div class="attraction-content">
+                            <h3>Willowbrook Heritage Museum</h3>
+                            <p class="attraction-category">Historic Site</p>
+                            <p>Discover our village's rich history through artifacts, photographs, and interactive exhibits spanning over 200 years.</p>
+                            <div class="attraction-details">
+                                <span class="detail-item">📍 Main Street</span>
+                                <span class="detail-item">🕒 Wed-Sun 11AM-5PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Riverside Recreation Area -->
+                    <div class="attraction-card" data-category="recreation nature">
+                        <div class="attraction-image">🏊</div>
+                        <div class="attraction-content">
+                            <h3>Riverside Recreation Area</h3>
+                            <p class="attraction-category">Recreation & Nature</p>
+                            <p>A beautiful spot along Willowbrook Creek featuring swimming holes, fishing spots, and picnic areas surrounded by willow trees.</p>
+                            <div class="attraction-details">
+                                <span class="detail-item">📍 Creek Road</span>
+                                <span class="detail-item">🕒 Sunrise to Sunset</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Farmers Market Plaza -->
+                    <div class="attraction-card" data-category="recreation">
+                        <div class="attraction-image">🥕</div>
+                        <div class="attraction-content">
+                            <h3>Farmers Market Plaza</h3>
+                            <p class="attraction-category">Recreation</p>
+                            <p>Every Saturday, local farmers and artisans gather to sell fresh produce, handmade crafts, and delicious baked goods.</p>
+                            <div class="attraction-details">
+                                <span class="detail-item">📍 Market Square</span>
+                                <span class="detail-item">🕒 Saturdays 8AM-2PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sunset Overlook -->
+                    <div class="attraction-card" data-category="nature">
+                        <div class="attraction-image">🌅</div>
+                        <div class="attraction-content">
+                            <h3>Sunset Overlook</h3>
+                            <p class="attraction-category">Nature</p>
+                            <p>A scenic viewpoint atop Willowbrook Hill offering panoramic views of the village and surrounding countryside, especially beautiful at sunset.</p>
+                            <div class="attraction-details">
+                                <span class="detail-item">📍 Hillside Road</span>
+                                <span class="detail-item">🕒 Always Accessible</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Community Garden -->
+                    <div class="attraction-card" data-category="recreation nature">
+                        <div class="attraction-image">🌻</div>
+                        <div class="attraction-content">
+                            <h3>Community Garden</h3>
+                            <p class="attraction-category">Recreation & Nature</p>
+                            <p>A collaborative space where residents grow vegetables, herbs, and flowers together. Visitors are welcome to stroll through the paths.</p>
+                            <div class="attraction-details">
+                                <span class="detail-item">📍 Garden Lane</span>
+                                <span class="detail-item">🕒 Daily 6AM-8PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visitor Information -->
+        <section class="visitor-info">
+            <div class="container">
+                <h2>Visitor Information</h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-icon">🚗</div>
+                        <h3>Getting Here</h3>
+                        <p>Willowbrook is easily accessible by car via Route 42. Free parking is available at Village Green Park and near most attractions.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🗺️</div>
+                        <h3>Guided Tours</h3>
+                        <p>Free guided walking tours are available every Saturday at 10 AM, starting from the Village Hall. No reservation needed!</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📱</div>
+                        <h3>Self-Guided Tour</h3>
+                        <p>Download our village map from the contact page and explore at your own pace. All attractions are within walking distance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Willowbrook Village</h3>
+                    <p>A place where memories are made and traditions live on.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="attractions.html">Attractions</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>📍 123 Village Green, Willowbrook</p>
+                    <p>📞 (555) 123-4567</p>
+                    <p>✉️ info@willowbrook.village</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Willowbrook Village. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

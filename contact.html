@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Khalidhip Village</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>Khalidhip Village</h1>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="attractions.html" class="nav-link">Attractions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="events.html" class="nav-link">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link active">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>Get in touch with Khalidhip Village officials and departments</p>
+            </div>
+        </section>
+
+        <!-- Contact Information -->
+        <section class="contact-info">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Main Contact -->
+                    <div class="contact-card">
+                        <div class="contact-icon">🏛️</div>
+                        <h3>Village Hall</h3>
+                        <div class="contact-details">
+                            <p>📍 123 Village Green, Khalidhip</p>
+                            <p>📞 9827878887</p>
+                            <p>✉️ info@willowbrook.village</p>
+                            <p>🕒 Monday - Friday: 9:00 AM - 5:00 PM</p>
+                        </div>
+                    </div>
+
+                    <!-- Mayor's Office -->
+                    <div class="contact-card">
+                        <div class="contact-icon">👨‍💼</div>
+                        <h3>Mayor's Office</h3>
+                        <div class="contact-details">
+                            <p>📞 (555) 123-4568</p>
+                            <p>✉️ mayor@khalidhip.village</p>
+                            <p>🕒 By appointment</p>
+                            <p>Office hours: Tuesday & Thursday 2-4 PM</p>
+                        </div>
+                    </div>
+
+                    <!-- Village Clerk -->
+                    <div class="contact-card">
+                        <div class="contact-icon">👩‍💼</div>
+                        <h3>Village Clerk</h3>
+                        <div class="contact-details">
+                            <p>📞 (555) 123-4569</p>
+                            <p>✉️ clerk@khalidhip.village</p>
+                            <p>🕒 Monday - Friday: 9:00 AM - 5:00 PM</p>
+                            <p>Records, permits, and licensing</p>
+                        </div>
+                    </div>
+
+                    <!-- Public Works -->
+                    <div class="contact-card">
+                        <div class="contact-icon">🔧</div>
+                        <h3>Public Works</h3>
+                        <div class="contact-details">
+                            <p>📞 (555) 123-4570</p>
+                            <p>✉️ publicworks@khalidhip.village</p>
+                            <p>🕒 Monday - Friday: 7:00 AM - 3:30 PM</p>
+                            <p>Road maintenance, water, and utilities</p>
+                        </div>
+                    </div>
+
+                    <!-- Emergency Services -->
+                    <div class="contact-card emergency">
+                        <div class="contact-icon">🚨</div>
+                        <h3>Emergency Services</h3>
+                        <div class="contact-details">
+                            <p class="emergency-number">📞 911</p>
+                            <p>🚒 Fire Department: (555) 123-4571</p>
+                            <p>👮 Police (Non-emergency): (555) 123-4572</p>
+                            <p>🏥 Medical Emergency: 911</p>
+                        </div>
+                    </div>
+
+                    <!-- Tourism -->
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Visitor Information</h3>
+                        <div class="contact-details">
+                            <p>📞 (555) 123-4573</p>
+                            <p>✉️ tourism.village</p>
+                            <p>🕒 Daily: 10:00 AM - 4:00 PM</p>
+                            <p>Tours, maps, and visitor guides</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-form-section">
+            <div class="container">
+                <h2>Send Us a Message</h2>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="department">Department</label>
+                        <select id="department" name="department">
+                            <option value="">Select a department</option>
+                            <option value="general">General Information</option>
+                            <option value="mayor">Mayor's Office</option>
+                            <option value="clerk">Village Clerk</option>
+                            <option value="publicworks">Public Works</option>
+                            <option value="tourism">Tourism & Visitors</option>
+                            <option value="events">Events & Community</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6" required placeholder="Please provide details about your inquiry..."></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="newsletter" name="newsletter">
+                        <label for="newsletter">Subscribe to our monthly newsletter for village updates and events</label>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Map and Directions -->
+        <section class="location-section">
+            <div class="container">
+                <h2>Find Us</h2>
+                <div class="location-content">
+                    <div class="map-placeholder">
+                        <div class="map-icon">🗺️</div>
+                        <p>Interactive Map</p>
+                        <p class="map-note">Khalidhip Village is located in the heart of the countryside, easily accessible via Route 42.</p>
+                    </div>
+                    <div class="directions">
+                        <h3>Directions</h3>
+                        <div class="direction-item">
+                            <strong>From the North:</strong>
+                            <p>Take Route 42 South for 15 miles. Turn right onto Village Road at the historic stone bridge.</p>
+                        </div>
+                        <div class="direction-item">
+                            <strong>From the South:</strong>
+                            <p>Take Route 42 North for 8 miles. Turn left onto Village Road just past Miller's Farm.</p>
+                        </div>
+                        <div class="direction-item">
+                            <strong>From the East:</strong>
+                            <p>Take County Road 15 West for 12 miles until it intersects with Route 42. Turn north and follow signs.</p>
+                        </div>
+                        <div class="direction-item">
+                            <strong>Public Transportation:</strong>
+                            <p>Regional bus service available Tuesday and Friday. Contact (555) 123-RIDE for schedules.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Business Hours -->
+        <section class="hours-section">
+            <div class="container">
+                <h2>Office Hours</h2>
+                <div class="hours-grid">
+                    <div class="hours-card">
+                        <h3>Village Hall</h3>
+                        <div class="hours-list">
+                            <div class="hour-item">
+                                <span class="day">Monday - Friday</span>
+                                <span class="time">9:00 AM - 5:00 PM</span>
+                            </div>
+                            <div class="hour-item">
+                                <span class="day">Saturday</span>
+                                <span class="time">10:00 AM - 2:00 PM</span>
+                            </div>
+                            <div class="hour-item">
+                                <span class="day">Sunday</span>
+                                <span class="time">Closed</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hours-card">
+                        <h3>Public Works</h3>
+                        <div class="hours-list">
+                            <div class="hour-item">
+                                <span class="day">Monday - Friday</span>
+                                <span class="time">7:00 AM - 3:30 PM</span>
+                            </div>
+                            <div class="hour-item">
+                                <span class="day">Emergency Line</span>
+                                <span class="time">24/7</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hours-card">
+                        <h3>Visitor Center</h3>
+                        <div class="hours-list">
+                            <div class="hour-item">
+                                <span class="day">Daily</span>
+                                <span class="time">10:00 AM - 4:00 PM</span>
+                            </div>
+                            <div class="hour-item">
+                                <span class="day">Extended Summer Hours</span>
+                                <span class="time">9:00 AM - 6:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Download Resources -->
+        <section class="resources-section">
+            <div class="container">
+                <h2>Helpful Resources</h2>
+                <div class="resources-grid">
+                    <div class="resource-item">
+                        <div class="resource-icon">🗺️</div>
+                        <h3>Village Map</h3>
+                        <p>Download our comprehensive village map with all attractions and points of interest marked.</p>
+                        <button class="download-btn" onclick="downloadResource('map')">Download PDF</button>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-icon">📅</div>
+                        <h3>Event Calendar</h3>
+                        <p>Get the full year's event calendar to plan your visits and participation in village activities.</p>
+                        <button class="download-btn" onclick="downloadResource('calendar')">Download PDF</button>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-icon">📋</div>
+                        <h3>Visitor Guide</h3>
+                        <p>Complete visitor guide with recommendations, tips, and insider knowledge about Khalidhip.</p>
+                        <button class="download-btn" onclick="downloadResource('guide')">Download PDF</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Khalidhip Village</h3>
+                    <p>A place where memories are made and traditions live on.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="attractions.html">Attractions</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>📍 123 Village Green, Khalidhip</p>
+                    <p>📞 (555) 123-4567</p>
+                    <p>✉️ info@khalidhip.village</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Khalidhip Village. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
